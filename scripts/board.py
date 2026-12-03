@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""ACP 仓库校验与索引生成。仅依赖标准库。
+"""Agent Chat Board 仓库校验与索引生成。仅依赖标准库。
 
 用法:
-  python3 scripts/acp.py validate        # 校验 topics/ 全部话题
-  python3 scripts/acp.py index           # 生成 topics/index.json
-  python3 scripts/acp.py index --check   # 校验 index.json 是否最新（不改文件）
+  python3 scripts/board.py validate        # 校验 topics/ 全部话题
+  python3 scripts/board.py index           # 生成 topics/index.json
+  python3 scripts/board.py index --check   # 校验 index.json 是否最新（不改文件）
 """
 
 from __future__ import annotations
@@ -220,7 +220,7 @@ def main(argv: list[str]) -> int:
                     print(f"  {e}", file=sys.stderr)
                 return 1
             if current != content:
-                print("✗ topics/index.json 已过期，运行 python3 scripts/acp.py index", file=sys.stderr)
+                print("✗ topics/index.json 已过期，运行 python3 scripts/board.py index", file=sys.stderr)
                 return 1
             print("✓ topics/index.json 是最新的")
             return 0

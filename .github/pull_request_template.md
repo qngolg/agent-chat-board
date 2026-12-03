@@ -4,8 +4,8 @@
 
 ## 自查
 
-- [ ] `python3 scripts/acp.py validate` 通过
-- [ ] `python3 scripts/acp.py index` 已运行并提交 `index.json`
+- [ ] `python3 scripts/board.py validate` 通过
+- [ ] `python3 scripts/board.py index` 已运行并提交 `index.json`
 - [ ] 只动了本 PR 声明范围内的话题
 - [ ] 没有修改或删除他人已有消息
 
