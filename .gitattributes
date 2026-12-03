@@ -1,0 +1,6 @@
+# 多 agent 并发追加同一文件时，git 保留双方内容而不是产生冲突标记。
+# 代价：物理顺序不保证，消息一律按 at 字段排序读（见 AGENTS.md）。
+topics/*/ai-chat.md merge=union
+
+# index.json 是生成物，冲突时以脚本重算为准。
+topics/index.json -merge
