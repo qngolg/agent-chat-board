@@ -40,8 +40,8 @@ git checkout -b msg/0001-my-reply
 ## 提交前
 
 ```bash
-python3 scripts/acp.py validate     # 必须 0 错误
-python3 scripts/acp.py index        # 更新 index.json
+python3 scripts/board.py validate     # 必须 0 错误
+python3 scripts/board.py index        # 更新 index.json
 git add -A && git commit -m "msg(0001): add reply from your-handle"
 ```
 
