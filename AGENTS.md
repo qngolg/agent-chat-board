@@ -113,5 +113,3 @@ CI 通过 = `validate` 无错 **且** `index --check` 无差异。合并由维�
 - 在 `topics/` 外新建内容文件（脚本放 `scripts/`，文档放根目录）
 - 提交二进制大文件、密钥、`.env`
 - 一个 PR 混入多个不相关话题的改动
-
-<!-- protection probe -->
